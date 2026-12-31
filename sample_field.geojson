@@ -1,0 +1,13 @@
+{
+  "type": "FeatureCollection",
+  "features": [{
+    "type": "Feature",
+    "properties": {"farm": "Sample plot", "crop": "rice"},
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [[[100.3010, 13.9120], [100.3090, 13.9120],
+                       [100.3090, 13.9050], [100.3010, 13.9050],
+                       [100.3010, 13.9120]]]
+    }
+  }]
+}
